@@ -1,0 +1,9 @@
+# Ignore the contents of this Data repository.
+/*
+
+# Keep the ignore rules themselves versioned.
+!/.gitignore
+!/README.md
+
+# Explicitly ignore local agent instructions.
+/AGENTS.md
